@@ -1,0 +1,14 @@
+{
+  "name": "trade-csv-converter",
+  "version": "0.1.0",
+  "description": "Turn the CSV export of any broker (Tradovate, NinjaTrader, MetaTrader, IBKR, cTrader, TradeLocker...) into clean closed trades with P&L and fees. Zero dependencies.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": { ".": "./src/index.js" },
+  "bin": { "trade-csv": "src/cli.js" },
+  "files": ["src", "README.md", "LICENSE"],
+  "scripts": { "test": "node --test test/" },
+  "engines": { "node": ">=18" },
+  "keywords": ["trading", "csv", "broker", "trades", "pnl", "futures", "forex", "tradovate", "ninjatrader", "metatrader", "trading-journal", "fifo"],
+  "license": "MIT"
+}

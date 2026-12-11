@@ -1,0 +1,3 @@
+Ticket;Open Time;Type;Volume;Symbol;Open Price;Close Time;Close Price;Commission;Profit
+50001;27.11.2026 10:02;buy;1,00;EURUSD;1,05210;27.11.2026 11:15;1,05310;-3,50;100,00
+50002;27.11.2026 14:20;sell;0,50;XAUUSD;2650,10;27.11.2026 15:05;2654,20;-8,50;-205,00
